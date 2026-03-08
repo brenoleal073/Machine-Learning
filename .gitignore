@@ -1,0 +1,12 @@
+# Ambientes Virtuais (Virtual Environments)
+venv/
+.venv/
+env/
+
+# Checkpoints e Arquivos Temporários do Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Cache do Python (Opcional, mas muito recomendado)
+__pycache__/
+*.pyc
